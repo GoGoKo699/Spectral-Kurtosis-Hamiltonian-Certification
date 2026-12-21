@@ -1,0 +1,19 @@
+# Spectral-Kurtosis Hamiltonian Certification
+
+> Optimal minimax unknown forward-evolution time for constant-relative tolerant normalized Frobenius certification, with a fourth-moment promise on far residual Hamiltonians.
+
+Read the exact model before transferring a result: ordinary unconditional forward evolution; separately charged known target inverse-model controls; traceless bounded Hamiltonians; fixed native schedules or independent random mixtures; trusted preparation and measurement; and far-side spectral kurtosis. The lower bound is worst case over admissible target/unknown pairs, not every target individually. The theorem concerns unknown evolution time, not unrestricted gate cost.
+
+## Study routes
+- [Overview](README.md): question, theorem, operational protocol, locality.
+- [Science map](science/README.md): connected derivation.
+- [Model](science/model.md): exact promises and resource conventions.
+- [Upper bound](science/upper-bound.md): random-time sinc bound, moment control, matched Pauli score and statistical decision.
+- [Lower bound](science/lower-bound.md): centered spectral blocks and attribution of imported theorem.
+- [Resources](science/resources.md): Trotter approximation, target pulses, schedule, local gates and confidence.
+- [Examples](science/worked-examples.md): regimes and locality implications.
+- [Related work](references/RELATED_WORK.md): prior testing and access models.
+- [Bibliography](references/references.bib): source metadata.
+- [Learning map](learning/README.md): educational anchor and project-defined milestones.
+- [30 milestones](learning/MILESTONES.md): understanding targets.
+- [Verification](verification/README.md): finite checks, not substitutes for proofs.
